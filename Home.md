@@ -1,6 +1,7 @@
-Welcome to the 231 wiki!
-|sl.No||Name||adress| 
-|1||shreyas naik||devatishitta near gurukul karwar| 
-|2||manjunath.b||mruntyunjaya layout hubli| 
-|3||anjali||vidyanagar,hubli| 
-|4||anuspoorti||shahapur,hubli|
+# INTRODUCTION
+|sl.No|Name|address| 
+|-----|----|-------|
+|1|Shreyas naik|devatishitta near gurukul, Karwar| 
+|2|Manjunath|mruntyunjaya layout, Hubli| 
+|3|Anjali|vidyanagar,Hubli| 
+|4|Anuspoorti|shahapur,Hubli|
